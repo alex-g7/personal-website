@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OG card</title>
+<!-- Source for og-image.png (1200x627, LinkedIn 1.91:1). Rasterize with headless Chrome --screenshot --window-size=1200,627 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1200px;height:627px;overflow:hidden;background:#0a0d14;color:#f3f5f9;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .bg{position:absolute;inset:0;background:
+    radial-gradient(640px 420px at 88% 18%,rgba(61,123,255,.28),transparent 70%),
+    radial-gradient(560px 380px at 8% 100%,rgba(139,123,255,.22),transparent 70%),
+    #0a0d14}
+  .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 30%,transparent 80%)}
+  .card{position:absolute;inset:0;padding:72px 80px;display:flex;flex-direction:column;justify-content:space-between}
+  .top{display:flex;align-items:center;gap:18px}
+  .mark{width:64px;height:64px}
+  .site{font:500 22px/1 "Geist Mono",monospace;color:#8a93a3;letter-spacing:.02em}
+  h1{margin:0;font-size:104px;line-height:.95;letter-spacing:-.05em;font-weight:700}
+  h1 span{background:linear-gradient(92deg,#8db4ff,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .roles{display:flex;gap:12px;margin-top:30px}
+  .roles span{font-size:24px;font-weight:600;padding:12px 20px;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
+  .roles span:first-child{background:#3d7bff;border-color:#3d7bff;color:#fff}
+  .foot{display:flex;justify-content:space-between;align-items:flex-end;color:#a3abb8;font-size:22px}
+  .foot b{color:#f3f5f9;font-weight:600}
+  .stats{display:flex;gap:40px}
+  .stats div{font-size:20px;color:#a3abb8}
+  .stats strong{display:block;font-size:34px;color:#f3f5f9;letter-spacing:-.03em;font-weight:700;margin-bottom:2px}
+  .stats strong em{font-style:normal;color:#8db4ff}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="card">
+  <div class="top">
+    <svg class="mark" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d7bff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#g)"/><path fill="#fff" d="M32 11 L55 53 H44.5 L32 29.5 L19.5 53 H9 Z"/><rect x="25" y="41" width="14" height="6.5" rx="1.5" fill="#fff"/></svg>
+    <span class="site">alexeygrant.org</span>
+  </div>
+  <div>
+    <h1>Alex <span>Grant</span></h1>
+    <div class="roles"><span>QA Engineering Manager</span><span>Staff SDET</span><span>AI Quality Engineering</span></div>
+  </div>
+  <div class="foot">
+    <div class="stats">
+      <div><strong>10<em>+</em></strong>years in QA</div>
+      <div><strong>100<em>+</em></strong>engineers led</div>
+      <div><strong>100,000<em>+</em></strong>automated scenarios</div>
+    </div>
+    <div><b>Tampa, FL · USA</b> · remote</div>
+  </div>
+</div>
+</body>
+</html>

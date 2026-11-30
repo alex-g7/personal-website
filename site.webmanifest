@@ -1,0 +1,14 @@
+{
+  "name": "Alex Grant – QA Engineering Manager | Staff SDET",
+  "short_name": "Alex Grant",
+  "description": "QA Engineering Manager and Staff SDET in Tampa, FL.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0a0d14",
+  "theme_color": "#0a0d14",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

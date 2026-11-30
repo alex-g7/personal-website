@@ -12,10 +12,14 @@
   <meta property="og:title" content="Alex Grant · QA Engineering Manager | Staff SDET | AI Quality Engineering">
   <meta property="og:description" content="Hands-on QA engineering manager: leading QA teams and test strategy while building Playwright, Maestro, CI/CD, and LLM evaluation systems. 10+ years across healthcare, aviation, finance, insurance, automotive, and education.">
   <meta property="og:url" content="https://alexeygrant.org/">
-  <meta property="og:image" content="https://alexeygrant.org/profile.jpg">
-  <meta property="og:image:alt" content="Portrait of Alex Grant">
+  <meta property="og:image" content="https://alexeygrant.org/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Alex Grant — QA Engineering Manager | Staff SDET | AI Quality Engineering">
   <meta property="og:site_name" content="Alex Grant">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://alexeygrant.org/og-image.png">
   <meta name="twitter:title" content="Alex Grant · QA Engineering Manager | Staff SDET">
   <meta name="twitter:description" content="Hands-on QA Engineering Manager and Staff SDET: team leadership, test strategy, Playwright and Maestro automation, CI/CD quality gates, LLM evaluation. Tampa, FL · remote.">
   <meta name="author" content="Alex Grant">
@@ -23,8 +27,10 @@
   <meta name="keywords" content="QA Engineering Manager, QA Manager, Quality Engineering Manager, Staff SDET, Principal SDET, Software Development Engineer in Test, Test Automation Architect, AI Quality Engineering, LLM Evaluation, Playwright, Maestro, TypeScript, CI/CD, GitHub Actions, Tampa Florida, Remote">
   <link rel="alternate" type="application/pdf" title="Alex Grant – Resume (PDF)" href="https://alexeygrant.org/Alex_Grant_Resume.pdf">
   <link rel="sitemap" type="application/xml" href="https://alexeygrant.org/sitemap.xml">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
@@ -136,7 +142,10 @@
     .nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1240px;margin:0 auto;padding:8px 8px 8px 14px;border-radius:18px;border:1px solid transparent;transition:background .35s,border-color .35s,max-width .45s cubic-bezier(.3,.7,.2,1),box-shadow .35s}
     header.scrolled .nav{max-width:1040px;background:color-mix(in srgb,var(--bg) 72%,transparent);border-color:var(--border);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);box-shadow:0 10px 40px rgba(0,0,0,.18)}
     .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
-    .brand-mark{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font:700 12px/1 "Geist Mono",monospace;letter-spacing:-.02em}
+    .brand-mark{width:30px;height:30px;flex-shrink:0;border-radius:9px;box-shadow:0 4px 14px rgba(61,123,255,.35);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+    .brand:hover .brand-mark{transform:rotate(-6deg) scale(1.06)}
+    h1,h2,h3{text-wrap:balance}
+    p,li{text-wrap:pretty}
     .nav-links{position:relative;display:flex;gap:2px;list-style:none;margin:0;padding:4px;border-radius:14px;background:var(--surface);border:1px solid var(--border)}
     .nav-links a{position:relative;z-index:1;display:block;padding:7px 13px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);transition:color .25s}
     .nav-links a:hover,.nav-links a.active{color:var(--text)}
@@ -512,7 +521,7 @@
 <header id="header">
   <div class="nav">
     <a class="brand" href="#hero" aria-label="Alex Grant, back to top">
-      <span class="brand-mark" aria-hidden="true">AG</span>
+      <svg class="brand-mark" aria-hidden="true" viewBox="0 0 64 64" width="30" height="30"><defs><linearGradient id="bm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d7bff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient><linearGradient id="bm-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#bm-g)"/><rect x="1" y="1" width="62" height="62" rx="17" fill="none" stroke="url(#bm-s)" stroke-width="2"/><path fill="#fff" d="M32 11 L55 53 H44.5 L32 29.5 L19.5 53 H9 Z"/><rect x="25" y="41" width="14" height="6.5" rx="1.5" fill="#fff"/></svg>
       <span>Alex Grant</span>
     </a>
     <nav aria-label="Primary">
